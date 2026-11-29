@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Building an AI Knowledge Base</title>
+  <desc>Documents flowing into embeddings and retrieval for an LLM.</desc>
+  <defs>
+    <linearGradient id="kbGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4c1d95;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrowKb" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0 0, 8 4, 0 8" fill="#93c5fd"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="url(#kbGradient)"/>
+  <g transform="translate(400, 200)" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.95">
+    <rect x="-120" y="-50" width="56" height="72" rx="4" fill="rgba(255,255,255,0.15)" stroke="#e9d5ff"/>
+    <rect x="-112" y="-42" width="56" height="72" rx="4" fill="rgba(255,255,255,0.12)" stroke="#c4b5fd"/>
+    <rect x="-104" y="-34" width="56" height="72" rx="4" fill="rgba(255,255,255,0.2)" stroke="#ffffff"/>
+    <line x1="-92" y1="-14" x2="-56" y2="-14" stroke="#ddd6fe" stroke-width="2"/>
+    <line x1="-92" y1="2" x2="-68" y2="2" stroke="#ddd6fe" stroke-width="2"/>
+    <path d="M -40 8 L 20 8" stroke="#93c5fd" stroke-width="3" marker-end="url(#arrowKb)"/>
+    <circle cx="55" cy="-25" r="8" fill="#60a5fa" stroke="#bfdbfe"/>
+    <circle cx="85" cy="5" r="8" fill="#34d399" stroke="#a7f3d0"/>
+    <circle cx="55" cy="35" r="8" fill="#fbbf24" stroke="#fde68a"/>
+    <line x1="55" y1="-25" x2="85" y2="5" stroke="#93c5fd" stroke-width="1.5"/>
+    <line x1="85" y1="5" x2="55" y2="35" stroke="#93c5fd" stroke-width="1.5"/>
+    <line x1="55" y1="-25" x2="55" y2="35" stroke="#93c5fd" stroke-width="1.5"/>
+    <path d="M 100 8 L 130 8" stroke="#93c5fd" stroke-width="3"/>
+    <rect x="135" y="-35" width="95" height="70" rx="14" fill="rgba(255,255,255,0.2)" stroke="#ffffff"/>
+    <path d="M 155 35 L 165 48 L 175 35" fill="rgba(255,255,255,0.2)" stroke="#ffffff"/>
+    <line x1="155" y1="-12" x2="210" y2="-12" stroke="#e0e7ff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="155" y1="5" x2="195" y2="5" stroke="#e0e7ff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="155" y1="22" x2="200" y2="22" stroke="#e0e7ff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="360" font-family="Arial, sans-serif" font-size="40" font-weight="bold"
+        fill="white" text-anchor="middle">Building an AI Knowledge Base</text>
+  <text x="400" y="400" font-family="Arial, sans-serif" font-size="22"
+        fill="rgba(255,255,255,0.9)" text-anchor="middle">Ingestion, RAG &amp; retrieval</text>
+</svg>
