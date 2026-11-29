@@ -2,6 +2,7 @@
 layout: page
 mathjax: true
 title: AI Agents
+redirect_from: /ai_agents
 ---
 #### Articles
 * [Doing more with less: meta-reasoning and meta-learning in humans and machines](https://cocosci.princeton.edu/papers/doing-more-with-less.pdf) (2023)
@@ -37,7 +38,7 @@ title: AI Agents
 * Latent Space: [Codium demo](https://www.youtube.com/watch?v=9tPKJPqVqLs) (2023)
 
 #### Tools
-* [The AI Retrieval Stack](/ai_retrieval_stack)
+* [The AI Retrieval Stack](/artificial_intelligence/retrieval_stack)
 * [Langchain](https://python.langchain.com/en/latest/getting_started/getting_started.html)
   * Tutorials
     * Misbah Syed: [Build a Langchain agent in under 30m](https://twitter.com/MisbahSy/status/1655587763679289351), [youtube](https://www.youtube.com/watch?v=jDJIIVWTZDE) (2023)
@@ -88,7 +89,7 @@ title: AI Agents
 * [Pop! Automation](https://www.popautomation.com/)
 
 #### Other
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Artificial Intelligence](/artificial_intelligence)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)

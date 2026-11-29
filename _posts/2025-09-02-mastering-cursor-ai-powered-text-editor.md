@@ -400,4 +400,4 @@ The future of coding isn't about AI replacing developers - it's about developers
 
 ---
 
-*Interested in more AI-powered development tools? Check out my other posts on [AI code editors](https://bitdribble.github.io/ai_code_editors) and [artificial intelligence applications](https://bitdribble.github.io/artificial_intelligence) in software development.*
+*Interested in more AI-powered development tools? Check out my other posts on [AI code editors](https://bitdribble.github.io/artificial_intelligence/code_editors) and [artificial intelligence applications](https://bitdribble.github.io/artificial_intelligence) in software development.*

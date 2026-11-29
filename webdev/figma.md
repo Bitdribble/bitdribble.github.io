@@ -71,7 +71,7 @@ title: Figma
 
 #### Other
 * [Artificial Intelligence](/artificial_intelligence)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)
 * [Language Models](/language_models)

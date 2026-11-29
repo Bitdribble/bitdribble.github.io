@@ -2,6 +2,7 @@
 layout: page
 title: The AI Retrieval Stack
 mathjax: true
+redirect_from: /ai_retrieval_stack
 ---
 
 The **AI retrieval stack** is the pipeline that takes a query and returns relevant results. Getting it right requires answering a set of workload questions before choosing any particular tool:
@@ -743,7 +744,7 @@ For most real systems, the better question is:
 
 ## Related
 
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Artificial Intelligence](/artificial_intelligence)
 * [Cloud Data Platform](/cloud_data_platform)
 * [Cognitive Science](/cognitive_science)

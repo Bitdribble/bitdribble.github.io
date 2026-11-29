@@ -13,13 +13,13 @@ title: Robotics Process Automation (RPA) and Intelligent Process Automation (IPA
 * [Web scrapers](/web_scrapers)
 
 #### Also see
-* [AI Computer Use](/ai_computer_use)
+* [AI Computer Use](/artificial_intelligence/computer_use)
 
 #### Other
-* [AI Code Editors](/ai_code_editors)
-* [AI Computer Use](/ai_computer_use)
+* [AI Code Editors](/artificial_intelligence/code_editors)
+* [AI Computer Use](/artificial_intelligence/computer_use)
 * [Artificial Intelligence](/artificial_intelligence)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)
 * [Language Models](/language_models)

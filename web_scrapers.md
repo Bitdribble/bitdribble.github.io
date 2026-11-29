@@ -80,10 +80,10 @@ Accessibility over purity—**point-and-click** extraction and monitoring withou
 
 #### Also see
 * [Robotics Process Automation (RPA) and Intelligent Process Automation (IPA)](/robotics_process_automation)
-* [AI Computer Use](/ai_computer_use)
+* [AI Computer Use](/artificial_intelligence/computer_use)
 
 #### Other
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Artificial Intelligence](/artificial_intelligence)
 * [Webdev](/webdev)
   * [Dash](/webdev/dash)

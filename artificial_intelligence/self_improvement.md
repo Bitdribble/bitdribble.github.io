@@ -14,4 +14,4 @@ AI systems that improve their own capabilities, for example by writing better co
 * [Artificial Intelligence](/artificial_intelligence)
 * [Meta Learning](/meta_learning)
 * [Reinforcement Learning](/reinforcement_learning)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)

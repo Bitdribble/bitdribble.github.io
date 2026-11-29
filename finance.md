@@ -12,7 +12,7 @@ title: Finance
 
 #### Links
 * [Artificial Intelligence](/artificial_intelligence)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Cloud Data Platform](/cloud_data_platform)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)

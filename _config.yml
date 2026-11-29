@@ -118,6 +118,7 @@ plugins:
  - jekyll-seo-tag
  - jekyll-pdf-embed # Per example at https://github.com/MihajloNesic/minimal-mistakes-pdf-example/
  - jekyll-paginate-v2
+ - jekyll-redirect-from
 
 # Pagination configuration for jekyll-paginate-v2
 pagination:

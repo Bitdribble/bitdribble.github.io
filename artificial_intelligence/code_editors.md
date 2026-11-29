@@ -2,6 +2,7 @@
 layout: page
 mathjax: true
 title: AI Code Editors
+redirect_from: /ai_code_editors
 ---
 
 #### Claude Code
@@ -31,10 +32,10 @@ title: AI Code Editors
 * [Amp - Code Editor by Sourcegraph](/2025/09/22/amp-code-editor-by-sourcegraph.html)
 
 #### Other
-* [AI Code Editors](/ai_code_editors)
-* [AI Computer Use](/ai_computer_use)
+* [AI Code Editors](/artificial_intelligence/code_editors)
+* [AI Computer Use](/artificial_intelligence/computer_use)
 * [Artificial Intelligence](/artificial_intelligence)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Cloud Data Platform](/cloud_data_platform)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)

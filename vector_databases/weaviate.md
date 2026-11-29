@@ -28,4 +28,4 @@ title: Weaviate Software Stack
 * [Cloud Data Platform](/cloud_data_platform)
 * [Language Models](/language_models)
 * [Machine Learning](/machine_learning)
-* [The AI Retrieval Stack](/ai_retrieval_stack)
+* [The AI Retrieval Stack](/artificial_intelligence/retrieval_stack)

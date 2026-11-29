@@ -19,7 +19,7 @@ title: Jupyter Notebooks
 
 #### Other
 * [Artificial Intelligence](/artificial_intelligence)
-* [AI Agents](/ai_agents)
+* [AI Agents](/artificial_intelligence/agents)
 * [Cloud Data Platform](/cloud_data_platform)
 * [Language Models](/language_models)
 * [Probabilities and Statistics](/probabilities_and_statistics)

@@ -19,12 +19,14 @@ blog_posts_by_category_title: Blog Posts by Category
 
 ## Things I read, watch or follow
 
-* [AI Agents](/ai_agents)
-* [AI Code Editors](/ai_code_editors)
-* [AI Computer Use](/ai_computer_use)
-* [AI Retrieval Stack](/ai_retrieval_stack)
 * [Artificial Intelligence](/artificial_intelligence)
+  * [AI Agents](/artificial_intelligence/agents)
+  * [AI Code Editors](/artificial_intelligence/code_editors)
+  * [AI Computer Use](/artificial_intelligence/computer_use)
+  * [AI Retrieval Stack](/artificial_intelligence/retrieval_stack)
   * [AI Self Improvement](/artificial_intelligence/self_improvement)
+  * [Machine Learning](/machine_learning)
+    * [Huggingface](/machine_learning/huggingface)
 * [Healthcare](/healthcare)
   * [Biotech](/biotech)
     * [Cell Simulations](/biotech/cell_simulations)
@@ -75,8 +77,6 @@ blog_posts_by_category_title: Blog Posts by Category
 * [Language Models](/language_models)
 * [Literature](/literature)
 * [Low Code Apps](/low_code)
-* [Machine Learning](/machine_learning)
-  * [Huggingface](/machine_learning/huggingface)
 * [Market Trading](/market_trading)
 * [Marketing](/marketing)
 * Math
