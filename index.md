@@ -24,6 +24,7 @@ blog_posts_by_category_title: Blog Posts by Category
 * [AI Computer Use](/ai_computer_use)
 * [AI Retrieval Stack](/ai_retrieval_stack)
 * [Artificial Intelligence](/artificial_intelligence)
+  * [AI Self Improvement](/artificial_intelligence/self_improvement)
 * [Healthcare](/healthcare)
   * [Biotech](/biotech)
     * [Cell Simulations](/biotech/cell_simulations)

@@ -2,6 +2,9 @@
 layout: page
 title: Artificial Intelligence
 ---
+#### Topics
+* [AI Self Improvement](/artificial_intelligence/self_improvement)
+
 ### Links
 * [Eliezer Yudkowsky](https://www.yudkowsky.net/)
 * [Hutter Prize ](https://en.wikipedia.org/wiki/Hutter_Prize)
