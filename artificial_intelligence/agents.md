@@ -90,6 +90,7 @@ redirect_from: /ai_agents
 
 #### Other
 * [AI Agents](/artificial_intelligence/agents)
+* [AI Safety](/artificial_intelligence/safety)
 * [Artificial Intelligence](/artificial_intelligence)
 * [Cognitive Science](/cognitive_science)
 * [Computation Theory](/computation_theory)

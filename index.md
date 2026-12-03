@@ -24,6 +24,7 @@ blog_posts_by_category_title: Blog Posts by Category
   * [AI Code Editors](/artificial_intelligence/code_editors)
   * [AI Computer Use](/artificial_intelligence/computer_use)
   * [AI Retrieval Stack](/artificial_intelligence/retrieval_stack)
+  * [AI Safety](/artificial_intelligence/safety)
   * [AI Self Improvement](/artificial_intelligence/self_improvement)
   * [Machine Learning](/machine_learning)
     * [Huggingface](/machine_learning/huggingface)
