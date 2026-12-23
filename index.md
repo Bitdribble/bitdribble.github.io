@@ -138,6 +138,7 @@ blog_posts_by_category_title: Blog Posts by Category
   * [Editors](/editors)
 * [Computational Topology](/computational_topology)
 * [Unidentified Aerial Phenomena](/unidentified_aerial_phenomena)
+* [Unstructured Data Processing](/unstructured_data_processing)
 * [Webdev](/webdev)
   * [Dash](/webdev/dash)
   * [Excalidraw](/webdev/excalidraw)

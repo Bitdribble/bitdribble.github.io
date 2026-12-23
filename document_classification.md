@@ -17,6 +17,8 @@ title: Document Classification
 * [Computational Topology](/computational_topology)
 * [Document Classification](/document_classification)
 * [Language Models](/language_models)
+* [OCR](/ocr)
+* [Unstructured Data Processing](/unstructured_data_processing)
 * [Meta Learning](/meta_learning)
 * [Probabilities and Statistics](/probabilities_and_statistics)
 * [Robotics](/robotics)

@@ -323,6 +323,8 @@ gradient for the vast majority of the parameters
 * [Computational Topology](/computational_topology)
 * [Document Classification](/document_classification)
 * [Finance](/finance)
+* [OCR](/ocr)
+* [Unstructured Data Processing](/unstructured_data_processing)
 * [Language Models](/language_models)
 * [Meta Learning](/meta_learning)
 * [Probabilities and Statistics](/probabilities_and_statistics)

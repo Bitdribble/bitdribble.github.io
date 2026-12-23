@@ -19,6 +19,7 @@ title: Artificial Intelligence
 
 #### Other
 * [Cognitive Science](/cognitive_science)
+* [Unstructured Data Processing](/unstructured_data_processing)
 * [Computation Theory](/computation_theory)
 * [Probabilities and Statistics](/probabilities_and_statistics)
 * [Robotics](/robotics)

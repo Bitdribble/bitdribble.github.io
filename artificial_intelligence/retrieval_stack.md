@@ -752,6 +752,7 @@ For most real systems, the better question is:
 * [Computational Topology](/computational_topology)
 * [Document Classification](/document_classification)
 * [Finance](/finance)
+* [OCR](/ocr)
 * [Graph Databases](/graph_databases)
 * [Language Models](/language_models)
 * [Machine Learning](/machine_learning)
@@ -759,3 +760,4 @@ For most real systems, the better question is:
 * [Probabilities and Statistics](/probabilities_and_statistics)
 * [Robotics](/robotics)
 * [Self Driving Cars](/self_driving_cars)
+* [Unstructured Data Processing](/unstructured_data_processing)

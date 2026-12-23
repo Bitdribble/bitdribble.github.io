@@ -163,6 +163,7 @@ title: Cloud Data Platform
 * [Data Centers](/data_centers)
 * [ERP Integration](/erp_integration)
 * [Machine Learning](/machine_learning)
+* [Unstructured Data Processing](/unstructured_data_processing)
 * [Robotics](/robotics)
 * [Self Driving Cars](/self_driving_cars)
 
