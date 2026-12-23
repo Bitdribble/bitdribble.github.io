@@ -39,6 +39,7 @@ title: Yoga and Pilates
   * [Charlie Follows](https://www.youtube.com/@CharlieFollows):
     * [30M Energising Morning Flow](https://www.youtube.com/watch?v=FGrzapAAmWk) (2024)
     * [60 Min Yoga Flow](https://www.youtube.com/watch?v=L-z1HLkS_-Y) (2024)
+    * [20 Min Best Full Body Yoga Flow - Yoga For All Levels](https://www.youtube.com/watch?v=AQ4hWd2uANk)
 * Pilates
   * [Full Length Total Body Barre Workout - 40 Minutes](https://www.youtube.com/watch?v=NtwAHL_F2p8&t=1602s)
   * Eleni Fit:
