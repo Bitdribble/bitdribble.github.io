@@ -8,3 +8,8 @@ vendor/
 # Tailwind CSS executable
 tailwindcss
 tailwindcss-*
+# macOS
+.DS_Store
+
+# Emacs auto-save files
+\#*#
